@@ -1,0 +1,149 @@
+{
+  "validation": "PASS",
+  "annual_rows": 1428,
+  "top_50_entries": 1400,
+  "honorable_mentions": 28,
+  "annual_years": 28,
+  "source_documents": 28,
+  "collection_method_all_rows": {
+    "Retrospective": 510,
+    "Contemporaneous": 918
+  },
+  "record_status_all_rows": {
+    "Original": 1338,
+    "Approved correction": 90
+  },
+  "distinct_primary_artists_top_50": 549,
+  "artist_diversity_range": [
+    36,
+    46
+  ],
+  "artist_diversity_by_year": {
+    "1999": 46,
+    "2000": 39,
+    "2001": 40,
+    "2002": 39,
+    "2003": 46,
+    "2004": 39,
+    "2005": 40,
+    "2006": 41,
+    "2007": 42,
+    "2008": 41,
+    "2009": 43,
+    "2010": 46,
+    "2011": 45,
+    "2012": 38,
+    "2013": 40,
+    "2014": 41,
+    "2015": 39,
+    "2016": 40,
+    "2017": 39,
+    "2018": 36,
+    "2019": 40,
+    "2020": 36,
+    "2021": 39,
+    "2022": 45,
+    "2023": 42,
+    "2024": 36,
+    "2025": 42,
+    "2026": 42
+  },
+  "all_time_appearance_leaders": [
+    [
+      "King Gizzard & the Lizard Wizard",
+      17
+    ],
+    [
+      "Foo Fighters",
+      15
+    ],
+    [
+      "Birds of Tokyo",
+      15
+    ],
+    [
+      "Daughtry",
+      14
+    ],
+    [
+      "Nickelback",
+      13
+    ]
+  ],
+  "decade_appearance_leaders": {
+    "2000": [
+      "Nickelback",
+      11
+    ],
+    "2010": [
+      "Florence + the Machine",
+      9
+    ],
+    "2020": [
+      "King Gizzard & the Lizard Wizard",
+      11
+    ]
+  },
+  "genre_rows": 1428,
+  "genre_review_status_all_rows": {
+    "Provisional - crossover review": 180,
+    "Provisional - artist default": 1155,
+    "Provisional - song-specific": 82,
+    "Provisional - source-informed": 3,
+    "Unresolved": 4,
+    "Source-supported; review category": 4
+  },
+  "decade_comparison_rows": 267,
+  "decade_overlap": {
+    "2000": {
+      "Both Lists": 75,
+      "Personal Only": 25,
+      "Calculated Only": 25
+    },
+    "2010": {
+      "Both Lists": 58,
+      "Personal Only": 42,
+      "Calculated Only": 42
+    }
+  },
+  "decade_annual_link_status": {
+    "Matched": 244,
+    "Matched - annual metadata updated": 6,
+    "Unmatched to annual records": 17
+  },
+  "award_rows": 112,
+  "winning_primary_artists": 75,
+  "award_leaders": [
+    [
+      "Coldplay",
+      5
+    ],
+    [
+      "Fontaines D.C.",
+      4
+    ],
+    [
+      "Turnstile",
+      4
+    ],
+    [
+      "Santana",
+      3
+    ],
+    [
+      "U2",
+      3
+    ]
+  ],
+  "career_grand_slams": {
+    "Fontaines D.C.": 2026,
+    "Turnstile": 2025
+  },
+  "single_year_sweeps": [
+    {
+      "artist": "Turnstile",
+      "year": 2025
+    }
+  ],
+  "scope_note": "Validation checks the final CSVs; it does not independently verify each original release date, genre label, source document, or historical calculated score."
+}
